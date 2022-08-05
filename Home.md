@@ -4,7 +4,7 @@
                 <p>El presente informe de laboratorio tiene como objetivo principal explicar detalladamente el proceso realizado durante el 
                 laboratorio 1: “Ley de Ohm, Reducción de circuitos y leyes de Kirchhoff”, con la finalidad de tener un acercamiento a la 
                 elaboración de circuitos electrónicos de manera práctica y simulada para entender los fundamentos principales de los circuitos eléctricos.</p>
-           <h2>Marco teórico</h2>
+<h2>Marco teórico</h2>
             <ul>Carga: Propiedad eléctrica de las partículas atómicas de las que se compone la materia, su medida es coulombs (C).</ul>
             <ul>Corriente eléctrica: Velocidad de cambio de la carga respecto al tiempo, su medida son amperes (A).</ul>
             <ul>Tensión: También puede entenderse como diferencia de potencial, se define como la energía requerida para mover una 
