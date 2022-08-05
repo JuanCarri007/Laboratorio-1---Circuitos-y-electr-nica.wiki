@@ -1,0 +1,1 @@
+#Práctica de laboratorio 1: Ley de Ohm, Reducción de circuitos, Leyes de Kirchhoff# 
