@@ -19,7 +19,7 @@
             <h2>Parte 2: Validación de resultados por medio de Proteus</h2>
             <h3>Corrientes y voltajes de los elementos reistivos</h3>
             <h2>Parte 3</h2>
-        <img src="../Corriente 1.SVG" alt="">
+        <img src="./Corriente 1.SVG" alt="">
            <h2>Fórmulas empleadas</h2>
             <h2>Procedimientos realizados</h2>
                 <h3>Cálculos teóricos</h3>
