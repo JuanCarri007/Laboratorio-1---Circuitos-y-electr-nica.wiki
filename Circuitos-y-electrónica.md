@@ -18,17 +18,34 @@
 
 <div align="center">
     
+Primero calculamos la resistencia equivalente de R2 y R3 en paralelo:
+
 ![unknown](https://user-images.githubusercontent.com/71296301/182996861-1a502518-7d76-40cf-ae9b-bb82282b75e1.png)
+
+Ahora la resistencia equivalente del circuito, hallandola de la Re2 junto a
+R1 que quedan en serie
 
 ![unknown](https://user-images.githubusercontent.com/71296301/182997097-ada2e002-9ac5-4e4b-a76c-5d63512cde5f.png)
 
+Ahora calculamos la corriente de Ret.
+
 ![unknown](https://user-images.githubusercontent.com/71296301/182997133-04148571-edd8-4b29-9102-f29ff358083b.png)
+
+Con la misma calculamos el voltaje de R1 y Re1
 
 ![unknown](https://user-images.githubusercontent.com/71296301/182997182-be870ada-ff97-4409-aba2-187b88601772.png)
 
+Y por ultimo calculamos la corriente de R2 y E3 con Re1
+
 ![unknown](https://user-images.githubusercontent.com/71296301/182997215-629bbc1e-f8bd-4ea2-8bc7-fc0cc480bd3c.png)
 
+Ahora verificamos las potencias del circuito
+
 ![unknown](https://user-images.githubusercontent.com/71296301/182997257-8576bd80-a3f8-4776-8f1d-52e8dfe7dd5c.png)
+
+Debido a que Pet=P1+P2+P3, se cumple la ley de la conservacion de la
+energia
+
 </div>
             <h2>Parte 2: Validación de resultados por medio de Proteus</h2>
             <h3>Corrientes y voltajes de los elementos resistivos</h3>
