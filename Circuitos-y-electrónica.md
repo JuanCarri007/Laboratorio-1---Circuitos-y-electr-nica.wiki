@@ -70,6 +70,10 @@ energia
 ![PotenciaFuente](https://user-images.githubusercontent.com/71296301/182996131-f2dee69d-1ce9-405c-8f81-91c830ae5857.SVG)
 </div>
            <h2>Parte 3: Validación de resultados por experimentación</h2>
+
+![Captura de pantalla 2022-08-05 085445](https://user-images.githubusercontent.com/71296301/183091917-4188469a-eee4-4257-ad56-0406abde03b4.png)
+
+![Captura de pantalla 2022-08-05 085534](https://user-images.githubusercontent.com/71296301/183092011-e3b553f9-bfcd-4dbe-aaf5-21857b58c87f.png)
            <h1>Circuito #2</h1>
             <h2>Parte 1: Determinar teóricamente por medio de la ley de Ohm, leyes de Kirchhoff y reducción de resistencias</h2>
 <div align="center">
@@ -154,6 +158,10 @@ cumple la ley de la conservacion de la energia
 ![Potenciafuente2](https://user-images.githubusercontent.com/71296301/183006368-150827bb-0c4e-4686-b620-576bef3267a0.SVG)
 </div>
             <h2>Parte 3: Validación de resultados por experimentación</h2>
+
+![Captura de pantalla 2022-08-05 085616](https://user-images.githubusercontent.com/71296301/183092111-1a2a9bb2-b904-4d3b-9311-c10e30f322da.png)
+
+![Captura de pantalla 2022-08-05 085650](https://user-images.githubusercontent.com/71296301/183092224-01cd2ec5-dbf0-4572-8ccc-f1cf84a74445.png)
                 <h2>Discusión</h2>
             <p>El grupo durante la parte teórica y simulada realizo una discusión de acuerdo a que tanto podria ser el porcentaje
 de erros en comparación de lo que se podria evidenciar durante la practica experimental, por ello se llegó a la hipotesis que el porcentaje iba a estar en el rango entre 8% y 10%, esto se debería a que la fuente de voltaje no brinda 5V constante,si no que tiene una varinza de +-0.1 V. <p>
