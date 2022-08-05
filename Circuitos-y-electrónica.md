@@ -155,7 +155,9 @@ cumple la ley de la conservacion de la energia
 </div>
             <h2>Parte 3: Validación de resultados por experimentación</h2>
                 <h2>Discusión</h2>
+            <p>El grupo durante la parte teórica y simulada realizo una discusión de acuerdo a que tanto podria ser el porcentaje
+de erros en comparación de lo que se podria evidenciar durante la practica experimental, por ello se llegó a la hipotesis que el porcentaje iba a estar en el rango entre 8% y 10%, esto se debería a que la fuente de voltaje no brinda 5V constante,si no que tiene una varinza de +-0.1 V. <p>
             <h2>Conclusiones y retos</h2>
             <p>Durante la realización del experimento se pudo concluir que en contrario a lo discutido durante la 
-                simulación, los resultados experimentales no fueron tan disparejos al<p>
+                simulación, los resultados experimentales no fueron tan disparejos al contrario no se llegó en ningun momento al intervalo nombrado durante la discusión,llegando a tener en su mayoria de datos, un error porcentual entre 0% y 7%.<p>
             <h2>Referencias</h2>
