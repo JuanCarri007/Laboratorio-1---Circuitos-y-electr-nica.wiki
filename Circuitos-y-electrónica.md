@@ -74,35 +74,60 @@ energia
             <h2>Parte 1: Determinar teóricamente por medio de la ley de Ohm, leyes de Kirchhoff y reducción de resistencias</h2>
 <div align="center">
 
+Para resolver el circuito, primero hallamos la resistencia equivalente de las 2
+resistencias en paralelo R7 y R8
+
 ![unknown](https://user-images.githubusercontent.com/71296301/183000544-f714dffe-4c26-48a6-bfe4-20e7bb930d15.png)
 </div>
 <div align="center">
+
+Y ahora las 4 resistencias en serie restantes; R5, R6, Re1 y R9
 
 ![unknown](https://user-images.githubusercontent.com/71296301/183000608-7379af8a-f071-4f71-ac08-e131b3a4b66d.png)
 </div>
 <div align="center">
 
+Ahora calculamos en serie R1, R2, R3 y R4
+
 ![unknown](https://user-images.githubusercontent.com/71296301/183000791-e78c0a0c-d48a-438e-9ce8-f15691f1ceaf.png)
 </div>
 <div align="center">
+
+Es importante ver que Re3 no le agrega resistencia al circuito, debido a que
+el cable con el que esta conectado se encuentra en corto circuito con Re2. Y este
+no cuenta con una terminal que se aproxime a tierra. Por lo tanto Re2 = Ret.
+De lo mismo se puede concluir:
 
 ![unknown](https://user-images.githubusercontent.com/71296301/183000833-3a8a4889-3d33-4bf2-b576-01ed09c24760.png)
 </div>
 <div align="center">
 
+Ahora calculamos la corriente del circuito mediante la resistencia equivalente
+Ret
+
 ![unknown](https://user-images.githubusercontent.com/71296301/183000887-145494eb-2bdb-4f89-9b63-f9561c6070a2.png)
 </div>
 <div align="center">
+
+El voltaje de R5, R6, Re1 y R9
 
 ![unknown](https://user-images.githubusercontent.com/71296301/183000931-235b1970-4be2-4056-92f9-858b894da22b.png)
 </div>
 <div align="center">
 
+Y finalmente la corriente de R7 y R8
+
 ![unknown](https://user-images.githubusercontent.com/71296301/183000976-ef721865-d937-4a9b-b167-fe1645c828a5.png)
 </div>
 <div align="center">
 
+Ahora con los valores finales calculamos las potencias del circuito
+
 ![unknown](https://user-images.githubusercontent.com/71296301/183001765-b5c28fba-5d91-4ea4-b1cf-e7ff51a5ea3e.png)
+
+Como La suma de las potencias es igual a la potencia suministrada Pet. Se
+cumple la ley de la conservacion de la energia
+
 </div>
             <h2>Parte 2: Validación de resultados por medio de Proteus</h2>
 <h3>Corrientes y voltajes de los elementos resistivos</h3>
