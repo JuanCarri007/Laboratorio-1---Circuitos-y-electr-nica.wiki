@@ -78,6 +78,11 @@ energía
 ![Captura de pantalla 2022-08-05 085445](https://user-images.githubusercontent.com/71296301/183091917-4188469a-eee4-4257-ad56-0406abde03b4.png)
 
 ![Captura de pantalla 2022-08-05 085534](https://user-images.githubusercontent.com/71296301/183092011-e3b553f9-bfcd-4dbe-aaf5-21857b58c87f.png)
+           <h1>Fotos prácticas de circuito 1:</h1>
+<div align="center">
+
+![IMG-20220805-WA0007 10743](https://user-images.githubusercontent.com/71296301/183095864-cd3b983e-e371-45c0-833d-69f65cb28cdc.png)
+</div>
            <h1>Circuito #2</h1>
 
 <div align="center">
@@ -171,6 +176,11 @@ cumple la ley de la conservación de la energía:
 ![Captura de pantalla 2022-08-05 085616](https://user-images.githubusercontent.com/71296301/183092111-1a2a9bb2-b904-4d3b-9311-c10e30f322da.png)
 
 ![Captura de pantalla 2022-08-05 085650](https://user-images.githubusercontent.com/71296301/183092224-01cd2ec5-dbf0-4572-8ccc-f1cf84a74445.png)
+<h1>Fotos prácticas de circuito 2:</h1>
+<div align="center">
+
+![IMG-20220805-WA0006 10741](https://user-images.githubusercontent.com/71296301/183096363-edb0de23-5f6b-4b23-9185-03f63a072587.png)
+</div>
                 <h2>Discusión</h2>
             <p>El grupo durante la parte teórica y simulada realizo una discusión de acuerdo a que tanto podría ser el porcentaje
 de erros en comparación de lo que se podría evidenciar durante la practica experimental, por ello se llegó a la hipótesis que el porcentaje iba a estar en el rango entre 8% y 10%, esto se debería a que la fuente de voltaje no brinda 5V constante, si no que tiene una varianza de +-0.1 V. <p>
