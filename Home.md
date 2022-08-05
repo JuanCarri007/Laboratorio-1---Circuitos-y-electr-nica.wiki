@@ -19,7 +19,7 @@
             <h2>Parte 2: Validación de resultados por medio de Proteus</h2>
             <h3>Corrientes y voltajes de los elementos resistivos</h3>
 ![Corriente 1](https://user-images.githubusercontent.com/71296301/182994256-aecd565d-b9c9-4500-be56-1b7e0893aa4f.SVG)
-            <h3>Potencia absorbida por los elementos reistivos</h3>
+            <h3>Potencia absorbida por los elementos resistivos</h3>
 ![Potencia1](https://user-images.githubusercontent.com/71296301/182995002-bfc01320-3410-4d09-b988-999f335ba8aa.SVG)
            <h2>Parte 3</h2>
             <h2>Procedimientos realizados</h2>
