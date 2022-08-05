@@ -83,6 +83,10 @@
 
 ![unknown](https://user-images.githubusercontent.com/71296301/183000976-ef721865-d937-4a9b-b167-fe1645c828a5.png)
 </div>
+<div align="center">
+
+![unknown](https://user-images.githubusercontent.com/71296301/183001765-b5c28fba-5d91-4ea4-b1cf-e7ff51a5ea3e.png)
+</div>
             <h2>Parte 2: Validación de resultados por medio de Proteus</h2>
 <h3>Corrientes y voltajes de los elementos resistivos</h3>
 <h2>Corrientes de los elementos</h2>
