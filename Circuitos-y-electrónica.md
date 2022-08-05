@@ -92,24 +92,24 @@
 <h2>Corrientes de los elementos</h2>
 <div align="center">
 
-![Corriente2](https://user-images.githubusercontent.com/71296301/182998367-28257fbf-9910-465e-9b5e-20a27a08e6ad.SVG)
+![Corriente2](https://user-images.githubusercontent.com/71296301/183006854-6d39355d-b995-4b77-bca7-9c513f9586c8.SVG)
 </div>
 <h2>Voltajes</h2>
 <div align="center">
 
-![Voltaje2](https://user-images.githubusercontent.com/71296301/182998524-c77732ba-a5de-4067-bfce-d6d6e284df3a.SVG)
+![Voltaje2](https://user-images.githubusercontent.com/71296301/183006680-2729b391-24db-4f7e-bb08-bce5cb52fb35.SVG)
 </div>
 <h3>Potencia absorbida por los elementos resistivos</h3>
 
 <div align="center">
 
-![Potencia2](https://user-images.githubusercontent.com/71296301/182998607-dd60d802-aaed-499c-bc5a-fe24baa1c577.SVG)
+![Potencia2](https://user-images.githubusercontent.com/71296301/183006562-9cb19df4-19e1-4bb2-a9ec-3f18fcf7662a.SVG)
 </div>
-<h3>Potencia suministrada por la fuente de tensión/h3>
+<h3>Potencia suministrada por la fuente de tensión</h3>
 
 <div align="center">
 
-![Potenciafuente2](https://user-images.githubusercontent.com/71296301/182998719-c49ef074-a95b-4058-bcd3-88817f4517e9.SVG)
+![Potenciafuente2](https://user-images.githubusercontent.com/71296301/183006368-150827bb-0c4e-4686-b620-576bef3267a0.SVG)
 </div>
             <h2>Parte 3: Validación de resultados por experimentación</h2>
                 <h3>Discusión</h3>
