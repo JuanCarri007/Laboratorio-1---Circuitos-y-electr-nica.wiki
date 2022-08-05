@@ -1,6 +1,5 @@
 <h1>Práctica de laboratorio 1: Ley de Ohm, Reducción de circuitos, Leyes de Kirchhoff</h1>
 <h3>Integrantes: Juan David Cárdenas Rincón, Alfonso Andrés Faraco Gómez, Ángel David Gómez Sánchez</h3>
-<p>Integrantes: Juan David Cárdenas Rincón, Alfonso Andrés Faraco Gómez, Ángel David Gómez Sánchez</p>
             <h2>Alcance de la práctica</h2>
                 <p>El presente informe de laboratorio tiene como objetivo principal explicar detalladamente el proceso realizado durante el 
                 laboratorio 1: “Ley de Ohm, Reducción de circuitos y leyes de Kirchhoff”, con la finalidad de tener un acercamiento a la 
@@ -30,21 +29,35 @@
 ![unknown](https://user-images.githubusercontent.com/71296301/182997257-8576bd80-a3f8-4776-8f1d-52e8dfe7dd5c.png)
             <h2>Parte 2: Validación de resultados por medio de Proteus</h2>
             <h3>Corrientes y voltajes de los elementos resistivos</h3>
+            <h2>Corrientes de los elementos</h2>
 
 ![Corriente 1](https://user-images.githubusercontent.com/71296301/182994256-aecd565d-b9c9-4500-be56-1b7e0893aa4f.SVG)
-</p>
+            <h2>Voltajes</h2>
+
+![Voltaje1](https://user-images.githubusercontent.com/71296301/182998088-5df0e757-b49f-45c0-8306-66ad0ad80d57.SVG)
             <h3>Potencia absorbida por los elementos resistivos</h3>
 
 ![Potencia1](https://user-images.githubusercontent.com/71296301/182995002-bfc01320-3410-4d09-b988-999f335ba8aa.SVG)
             <h3>Potencia suministrada por la fuente de tensión/h3>
 
 ![PotenciaFuente](https://user-images.githubusercontent.com/71296301/182996131-f2dee69d-1ce9-405c-8f81-91c830ae5857.SVG)
-           <h2>Parte 3</h2>
-            <h2>Procedimientos realizados</h2>
-                <h3>Cálculos teóricos</h3>
-                <h3>Por simulación</h3>
-                <h3>Por experimentación</h3>
-            <h2>Análisis de resultados</h2>
-                <h3>Tabla de resultados</h3>
+           <h2>Parte 3: Validación de resultados por experimentación</h2>
+           <h1>Circuito #2</h1>
+            <h2>Parte 1: Determinar teóricamente por medio de la ley de Ohm, leyes de Kirchhoff y reducción de resistencias</h2>
+            <h2>Parte 2: Validación de resultados por medio de Proteus</h2>
+<h3>Corrientes y voltajes de los elementos resistivos</h3>
+<h2>Corrientes de los elementos</h2>
+
+![Corriente2](https://user-images.githubusercontent.com/71296301/182998367-28257fbf-9910-465e-9b5e-20a27a08e6ad.SVG)
+<h2>Voltajes</h2>
+
+![Voltaje2](https://user-images.githubusercontent.com/71296301/182998524-c77732ba-a5de-4067-bfce-d6d6e284df3a.SVG)
+<h3>Potencia absorbida por los elementos resistivos</h3>
+
+![Potencia2](https://user-images.githubusercontent.com/71296301/182998607-dd60d802-aaed-499c-bc5a-fe24baa1c577.SVG)
+<h3>Potencia suministrada por la fuente de tensión/h3>
+
+![Potenciafuente2](https://user-images.githubusercontent.com/71296301/182998719-c49ef074-a95b-4058-bcd3-88817f4517e9.SVG)
+            <h2>Parte 3: Validación de resultados por experimentación</h2>
                 <h3>Discusión</h3>
             <h2>Conclusiones y retos</h2>
