@@ -1,5 +1,5 @@
 <h1>Práctica de laboratorio 1: Ley de Ohm, Reducción de circuitos, Leyes de Kirchhoff</h1>
-<h3>Integrantes: Juan David Cárdenas Rincón, Alfonso Andrés Faraco Gómez, Ángel David Gómez Sánchez</h3>
+<h3>Integrantes grupo 4: Juan David Cárdenas Rincón, Alfonso Andrés Faraco Gómez, Ángel David Gómez Sánchez</h3>
             <h2>Alcance de la práctica</h2>
                 <p>El presente informe de laboratorio tiene como objetivo principal explicar detalladamente el proceso realizado durante el 
                 laboratorio 1: “Ley de Ohm, Reducción de circuitos y leyes de Kirchhoff”, con la finalidad de tener un acercamiento a la 
