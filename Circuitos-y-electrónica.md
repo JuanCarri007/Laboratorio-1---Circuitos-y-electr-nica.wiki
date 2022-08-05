@@ -5,13 +5,13 @@
                 laboratorio 1: “Ley de Ohm, Reducción de circuitos y leyes de Kirchhoff”, con la finalidad de tener un acercamiento a la 
                 elaboración de circuitos electrónicos de manera práctica y simulada para entender los fundamentos principales de los circuitos eléctricos.</p>
 <h2>Marco teórico</h2>
-            <ul>Carga: Propiedad eléctrica de las partículas atómicas de las que se compone la materia, su medida es coulombs (C).</ul>
-            <ul>Corriente eléctrica: Velocidad de cambio de la carga respecto al tiempo, su medida son amperes (A).</ul>
+            <ul>Carga: Propiedad eléctrica de las partículas atómicas de las que se compone la materia, su medida es coulombs (C).[1]</ul>
+            <ul>Corriente eléctrica: Velocidad de cambio de la carga respecto al tiempo, su medida son amperes (A).[1]</ul>
             <ul>Tensión: También puede entenderse como diferencia de potencial, se define como la energía requerida para mover una 
-                 carga unitaria a través de un elemento, su medida son volts (V).</ul>
-            <ul>Potencia: Se define como la variación respecto al tiempo del gasto o absorción de energía, su medida son watts (W).</ul>
+                 carga unitaria a través de un elemento, su medida son volts (V).[1]</ul>
+            <ul>Potencia: Se define como la variación respecto al tiempo del gasto o absorción de energía, su medida son watts (W). [1]</ul>
             <ul>Fuente independiente ideal: Se define como el elemento activo que suministra una tensión o corriente especificada,
-                independiente de los demás elementos del circuito.
+                independiente de los demás elementos del circuito. [1]
             </ul>
 <h1>Circuito #1</h1>
             <h2>Parte 1: Determinar teóricamente por medio de la ley de Ohm, leyes de Kirchhoff y reducción de resistencias</h2>
@@ -162,3 +162,5 @@ de erros en comparación de lo que se podria evidenciar durante la practica expe
                 simulación, los resultados experimentales no fueron tan disparejos al contrario no se llegó en ningun momento al intervalo nombrado durante la discusión,llegando a tener en su mayoria de datos, un error porcentual entre 0% y 7%.<p>
 <p>Los errores de las resistencias medidas se encuentran dentro del rango de tolerancia de las mismas. Por lo cual podemos verificar la calidad de las mismas, sin superar si quiera el 2% de error del 5% de tolerancia dado por los fabricantes.<p>
             <h2>Referencias</h2>
+<ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
+<ul>[2] J.M.A López King, "Práctica No 1. Ley de Ohm, Reducción de circuitos, Leyes de Kirchhoff"</ul>
