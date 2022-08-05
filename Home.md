@@ -38,7 +38,7 @@
             <h3>Potencia absorbida por los elementos resistivos</h3>
 
 ![Potencia1](https://user-images.githubusercontent.com/71296301/182995002-bfc01320-3410-4d09-b988-999f335ba8aa.SVG)
-            <h3>Potencia suministrada por la fuente de tensión/h3>
+            <h3>Potencia suministrada por la fuente de tensión</h3>
 
 ![PotenciaFuente](https://user-images.githubusercontent.com/71296301/182996131-f2dee69d-1ce9-405c-8f81-91c830ae5857.SVG)
            <h2>Parte 3: Validación de resultados por experimentación</h2>
