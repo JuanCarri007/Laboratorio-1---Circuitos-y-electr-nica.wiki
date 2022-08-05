@@ -160,5 +160,5 @@ de erros en comparación de lo que se podria evidenciar durante la practica expe
             <h2>Conclusiones y retos</h2>
             <p>Durante la realización del experimento se pudo concluir que en contrario a lo discutido durante la 
                 simulación, los resultados experimentales no fueron tan disparejos al contrario no se llegó en ningun momento al intervalo nombrado durante la discusión,llegando a tener en su mayoria de datos, un error porcentual entre 0% y 7%.<p>
-<p>Los errores de las resistencias medidas se encuentran dentro del rango de tolerancia de las mismas. Por lo cual podemos verificar la calidad de las mismas, sin superar si quiera el 2% de error del 5% de tolerancia dado por los fabricantes.<\p>
+<p>Los errores de las resistencias medidas se encuentran dentro del rango de tolerancia de las mismas. Por lo cual podemos verificar la calidad de las mismas, sin superar si quiera el 2% de error del 5% de tolerancia dado por los fabricantes.<p>
             <h2>Referencias</h2>
