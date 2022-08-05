@@ -156,6 +156,6 @@ cumple la ley de la conservacion de la energia
             <h2>Parte 3: Validación de resultados por experimentación</h2>
                 <h2>Discusión</h2>
             <h2>Conclusiones y retos</h2>
-            <h3>Durante la realización del experimento se pudo concluir que en contrario a lo discutido durante la 
-                simulación, los resultados experimentales no fueron tan disparejos al
+            <p>Durante la realización del experimento se pudo concluir que en contrario a lo discutido durante la 
+                simulación, los resultados experimentales no fueron tan disparejos al<p>
             <h2>Referencias</h2>
