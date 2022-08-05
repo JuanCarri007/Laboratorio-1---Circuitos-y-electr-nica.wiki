@@ -112,6 +112,6 @@
 ![Potenciafuente2](https://user-images.githubusercontent.com/71296301/183006368-150827bb-0c4e-4686-b620-576bef3267a0.SVG)
 </div>
             <h2>Parte 3: Validación de resultados por experimentación</h2>
-                <h3>Discusión</h3>
+                <h2>Discusión</h2>
             <h2>Conclusiones y retos</h2>
             <h2>Referencias</h2>
