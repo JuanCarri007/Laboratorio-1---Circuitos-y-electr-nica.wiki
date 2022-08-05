@@ -1,11 +1,20 @@
 <h1>Práctica de laboratorio 1: Ley de Ohm, Reducción de circuitos, Leyes de Kirchhoff</h1>
 <h3>Integrantes: Juan David Cárdenas Rincón, Alfonso Andrés Faraco Gómez, Ángel David Gómez Sánchez</h3>
 <p>Integrantes: Juan David Cárdenas Rincón, Alfonso Andrés Faraco Gómez, Ángel David Gómez Sánchez</p>
-        <div class="informe">
             <h2>Alcance de la práctica</h2>
                 <p>El presente informe de laboratorio tiene como objetivo principal explicar detalladamente el proceso realizado durante el 
                 laboratorio 1: “Ley de Ohm, Reducción de circuitos y leyes de Kirchhoff”, con la finalidad de tener un acercamiento a la 
                 elaboración de circuitos electrónicos de manera práctica y simulada para entender los fundamentos principales de los circuitos eléctricos.</p>
+           <h2>Marco teórico</h2>
+            <ul>Carga: Propiedad eléctrica de las partículas atómicas de las que se compone la materia, su medida es coulombs (C).</ul>
+            <ul>Corriente eléctrica: Velocidad de cambio de la carga respecto al tiempo, su medida son amperes (A).</ul>
+            <ul>Tensión: También puede entenderse como diferencia de potencial, se define como la energía requerida para mover una 
+                 carga unitaria a través de un elemento, su medida son volts (V).</ul>
+            <ul>Potencia: Se define como la variación respecto al tiempo del gasto o absorción de energía, su medida son watts (W).</ul>
+            <ul>Fuente independiente ideal: Se define como el elemento activo que suministra una tensión o corriente especificada,
+                independiente de los demás elementos del circuito.
+            </ul>
+           <h2>Fórmulas empleadas</h2>
             <h2>Procedimientos realizados</h2>
                 <h3>Cálculos teóricos</h3>
                 <h3>Por simulación</h3>
