@@ -16,6 +16,8 @@
 <h1>Circuito #1</h1>
             <h2>Parte 1: Determinar teóricamente por medio de la ley de Ohm, leyes de Kirchhoff y reducción de resistencias</h2>
 
+<div align="center">
+    
 ![unknown](https://user-images.githubusercontent.com/71296301/182996861-1a502518-7d76-40cf-ae9b-bb82282b75e1.png)
 
 ![unknown](https://user-images.githubusercontent.com/71296301/182997097-ada2e002-9ac5-4e4b-a76c-5d63512cde5f.png)
@@ -27,37 +29,55 @@
 ![unknown](https://user-images.githubusercontent.com/71296301/182997215-629bbc1e-f8bd-4ea2-8bc7-fc0cc480bd3c.png)
 
 ![unknown](https://user-images.githubusercontent.com/71296301/182997257-8576bd80-a3f8-4776-8f1d-52e8dfe7dd5c.png)
+</div>
             <h2>Parte 2: Validación de resultados por medio de Proteus</h2>
             <h3>Corrientes y voltajes de los elementos resistivos</h3>
-            <h2>Corrientes de los elementos</h2>
+            <h3>Corrientes de los elementos</h3>
+<div align="center">
 
 ![Corriente 1](https://user-images.githubusercontent.com/71296301/182994256-aecd565d-b9c9-4500-be56-1b7e0893aa4f.SVG)
-            <h2>Voltajes</h2>
+</div>
+            <h3>Voltajes</h3>
+<div align="center">
 
 ![Voltaje1](https://user-images.githubusercontent.com/71296301/182998088-5df0e757-b49f-45c0-8306-66ad0ad80d57.SVG)
+</div>
             <h3>Potencia absorbida por los elementos resistivos</h3>
+<div align="center">
 
 ![Potencia1](https://user-images.githubusercontent.com/71296301/182995002-bfc01320-3410-4d09-b988-999f335ba8aa.SVG)
+</div>
             <h3>Potencia suministrada por la fuente de tensión</h3>
+<div align="center">
 
 ![PotenciaFuente](https://user-images.githubusercontent.com/71296301/182996131-f2dee69d-1ce9-405c-8f81-91c830ae5857.SVG)
+</div>
            <h2>Parte 3: Validación de resultados por experimentación</h2>
            <h1>Circuito #2</h1>
             <h2>Parte 1: Determinar teóricamente por medio de la ley de Ohm, leyes de Kirchhoff y reducción de resistencias</h2>
             <h2>Parte 2: Validación de resultados por medio de Proteus</h2>
 <h3>Corrientes y voltajes de los elementos resistivos</h3>
 <h2>Corrientes de los elementos</h2>
+<div align="center">
 
 ![Corriente2](https://user-images.githubusercontent.com/71296301/182998367-28257fbf-9910-465e-9b5e-20a27a08e6ad.SVG)
+</div>
 <h2>Voltajes</h2>
+<div align="center">
 
 ![Voltaje2](https://user-images.githubusercontent.com/71296301/182998524-c77732ba-a5de-4067-bfce-d6d6e284df3a.SVG)
+</div>
 <h3>Potencia absorbida por los elementos resistivos</h3>
 
+<div align="center">
 ![Potencia2](https://user-images.githubusercontent.com/71296301/182998607-dd60d802-aaed-499c-bc5a-fe24baa1c577.SVG)
+</div>
 <h3>Potencia suministrada por la fuente de tensión/h3>
 
+<div align="center">
+
 ![Potenciafuente2](https://user-images.githubusercontent.com/71296301/182998719-c49ef074-a95b-4058-bcd3-88817f4517e9.SVG)
+</div>
             <h2>Parte 3: Validación de resultados por experimentación</h2>
                 <h3>Discusión</h3>
             <h2>Conclusiones y retos</h2>
