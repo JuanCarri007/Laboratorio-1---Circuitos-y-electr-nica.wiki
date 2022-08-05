@@ -5,7 +5,7 @@
             <h2>Alcance de la práctica</h2>
                 <p>El presente informe de laboratorio tiene como objetivo principal explicar detalladamente el proceso realizado durante el 
                 laboratorio 1: “Ley de Ohm, Reducción de circuitos y leyes de Kirchhoff”, con la finalidad de tener un acercamiento a la 
-                elaboración de circuitos electrónicos para entender los fundamentos principales de los circuitos eléctricos.</p>
+                elaboración de circuitos electrónicos de manera práctica y simulada para entender los fundamentos principales de los circuitos eléctricos.</p>
             <h2>Procedimientos realizados</h2>
                 <h3>Cálculos teóricos</h3>
                 <h3>Por simulación</h3>
