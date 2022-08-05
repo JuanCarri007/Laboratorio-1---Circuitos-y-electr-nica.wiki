@@ -14,6 +14,10 @@
                 independiente de los demás elementos del circuito. [1]
             </ul>
 <h1>Circuito #1</h1>
+<div align="center">
+
+![Captura de pantalla 2022-08-05 090444](https://user-images.githubusercontent.com/71296301/183093807-24788fc1-92c4-4f7f-a5d5-57969a4d15b8.png)
+</div>
             <h2>Parte 1: Determinar teóricamente por medio de la ley de Ohm, leyes de Kirchhoff y reducción de resistencias</h2>
 
 <div align="center">
@@ -75,6 +79,11 @@ energia
 
 ![Captura de pantalla 2022-08-05 085534](https://user-images.githubusercontent.com/71296301/183092011-e3b553f9-bfcd-4dbe-aaf5-21857b58c87f.png)
            <h1>Circuito #2</h1>
+
+<div align="center">
+
+![Captura de pantalla 2022-08-05 090713](https://user-images.githubusercontent.com/71296301/183094160-75020d9b-5281-4b7d-8a35-566a42471e20.png)
+</div>
             <h2>Parte 1: Determinar teóricamente por medio de la ley de Ohm, leyes de Kirchhoff y reducción de resistencias</h2>
 <div align="center">
 
