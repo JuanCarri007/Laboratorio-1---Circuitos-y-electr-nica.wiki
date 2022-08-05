@@ -102,6 +102,7 @@
 <h3>Potencia absorbida por los elementos resistivos</h3>
 
 <div align="center">
+
 ![Potencia2](https://user-images.githubusercontent.com/71296301/182998607-dd60d802-aaed-499c-bc5a-fe24baa1c577.SVG)
 </div>
 <h3>Potencia suministrada por la fuente de tensión/h3>
